@@ -1,0 +1,11 @@
+[project]
+name = "web-app-todos"
+version = "0.1.0"
+description = "ToDo WebApp"
+requires-python = ">=3.15"
+dependencies = [
+    "streamlit>=1.68.0",
+]
+
+[tool.uv]
+package = false
